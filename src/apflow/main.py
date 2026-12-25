@@ -5,7 +5,6 @@ from sqlalchemy.exc import OperationalError, IntegrityError
 from sqlalchemy.orm import Session
 
 from apflow.db import get_db
-
 from apflow.routers import suppliers
 
 app = FastAPI()

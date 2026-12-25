@@ -4,7 +4,7 @@ from sqlalchemy.orm import Session
 
 from apflow.db import get_db
 from apflow.models import Supplier
-from apflow.schemas import SupplierCreate, SupplierRead
+from apflow.schemas import SupplierCreate, SupplierRead, SupplierUpdate
 
 # All routes here start with /suppliers and are grouped under "suppliers" in /docs
 router = APIRouter(prefix="/suppliers", tags=["suppliers"])
